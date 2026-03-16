@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+        <meta charset="UTF-8">
+        <style>
+            body {
+                background: url('https://cdn.prod.www.spiegel.de/images/910c0a6b-0001-0004-0000-000001423801_w1840_r1.5_fpx56.32_fpy44.99.webp') center/cover no-repeat fixed;
+            }
+            .product-cards {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                gap: 10rem 5rem;
+                margin: 3rem 0;
+            }
+            .product-card {
+                background: transparent;
+                border-radius: 2rem;
+                box-shadow: 0 8px 32px #0007;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                padding: 2rem 1.5rem;
+                transition: transform 0.2s, box-shadow 0.2s;
+                position: relative;
+            }
+            .product-card:hover {
+                transform: translateY(-8px) scale(1.03);
+                box-shadow: 0 16px 48px #000a;
+            }
+            .product-card img {
+                max-width: 120px;
+                max-height: 120px;
+                margin-bottom: 1.2rem;
+                border-radius: 1rem;
+                background: #fff2;
+                box-shadow: 0 2px 12px #0004;
+            }
+            .product-card span {
+                font-size: 1.3rem;
+                font-weight: bold;
+                margin-bottom: 0.5rem;
+                color: #fff;
+            }
+            .price {
+                color: #e0e0e0;
+                font-size: 1.1rem;
+                font-weight: normal;
+            }
+            @media (max-width: 900px) {
+                .product-cards {
+                    grid-template-columns: 1fr;
+                    grid-template-rows: auto;
+                }
+            }
+        </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alle Audio-Produkte</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">Meine Website</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html#shop">Shop</a></li>
+                <li><a href="index.html#about">Über mich</a></li>
+                <li><a href="index.html#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="shop-grid">
+            <h2 class="section-title">Alle Audio-Produkte</h2>
+            <div class="product-cards">
+                <div class="product-card">
+                    <a href="product1.html">
+                        <img src="https://www.promobilliger.de/media/cf/40/7f/1758989747/LT95054-N0002_1.jpg?ts=1758989747" alt="TWS Earbuds Sport">
+                        <span>TWS Earbuds Sport</span>
+                        <span class="price">~29 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product1.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product2.html">
+                        <img src="https://i.otto.de/i/otto/23e66078-811d-586b-b679-0ccbb7c04d8a?h=520&w=551&sm=clamp&upscale=true&fmt=auto" alt="Sony WF-C510">
+                        <span>Sony WF-C510</span>
+                        <span class="price">~39 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product2.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product3.html">
+                        <img src="https://img.source-werbeartikel.com/media/catalog/brand/cache/eeca3185ff98b53e1329c40d14a63552/d10f_1000/17/17-LT49730-N0011.png" alt="Fresh n Rebel Twins Ace">
+                        <span>Fresh n Rebel Twins Ace</span>
+                        <span class="price">~49 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product3.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product4.html">
+                        <img src="https://img.source-werbeartikel.com/media/catalog/product/cache/dc09e1c71e492175f875827bcbf6a37c/c/a/cac5f9343bff8bde4fe660fc46cff151de73ae05008dac8fdf02c7e26debe781.jpeg" alt="Fresh n Rebel Twins Blaze">
+                        <span>Fresh n Rebel Twins Blaze</span>
+                        <span class="price">~31 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product4.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product10.html">
+                        <img src="https://shop.cherry.de/de-de/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/2/5/2511-imageserver-php-id-eb5ffa146294-iko249undlang-36undforce-1undpreset-7undlabel-cx-h3w-black-front-pngundfilename-cx-h3w-black-front.webp" alt="CHERRY XTRFY H3 Wireless">
+                        <span>CHERRY XTRFY H3 Wireless</span>
+                        <span class="price">129,99 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product10.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product13.html">
+                        <img src="https://cdn.shopify.com/s/files/1/0520/7192/3885/files/A3028313_3838x.png?v=1766744736" alt="Soundcore Life Q35">
+                        <span>Soundcore Life Q35</span>
+                        <span class="price">99,99 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product13.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Meine Website</p>
+    </footer>
+</body>
+</html>

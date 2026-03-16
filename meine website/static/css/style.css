@@ -1,0 +1,450 @@
+/* Global layout */
+
+/* hero section styling */
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    color: #000;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    margin-top: 10px;
+}
+
+/* styling for hero section image */
+.hero .hero-image {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* adjust hero spacing on small screens */
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Hintergrundfarbe entfernt, damit Seiten-Background sichtbar */
+    color: #111;
+    scroll-behavior: smooth;
+    line-height: 1.6;
+}
+
+/* fixed translucent header similar to nothing.tech */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    padding: 10px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+header .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-left: 20px;
+    letter-spacing: 0.05em;
+}
+
+
+.main-nav {
+    background-color: #ebebeb;
+    color: white;
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.main-nav li {
+    margin: 0 15px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 0;
+    display: inline-block;
+    letter-spacing: 0.05em;
+    transition: color 0.2s;
+}
+
+.main-nav a:hover {
+    color: #ffd700;
+}
+
+/* header styles moved earlier */
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 15px;
+    padding-top: 80px; /* for fixed header */
+}
+
+section {
+    margin-bottom: 60px;
+    scroll-margin-top: 90px; /* allow fixed header offset */
+    padding: 0 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    padding: 20px 10px;
+}
+
+section#about img,
+.section-header img,
+.product-image img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    padding: 6px;
+    cursor: pointer;
+}
+
+
+.section-title,
+.section-header h2 {
+    font-size: 22px;
+    border-bottom: 3px solid #111;
+    padding-bottom: 6px;
+    margin-top: 25px;
+    color: #111;
+}
+
+/* product title banner similar to EPREL but darker */
+#product > h2.section-title, #product2 > h2.section-title {
+    background: #000;
+    color: #fff;
+    padding: 15px;
+    border-radius: 4px;
+    border-bottom: none;
+    margin-top: 0;
+}
+
+/* tables for product details */
+.product {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    animation: fadeIn 0.5s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+#product2 {
+    background: #111111;
+    color: #ffffff;
+}
+
+.product-image {
+    text-align: center;
+}
+
+.product-image img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    padding: 6px;
+    display: inline-block;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* at larger screens show image and tables side by side */
+@media (min-width: 768px) {
+    .product {
+        grid-template-columns: 300px 1fr;
+        align-items: start;
+    }
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    background: #111;
+    font-size: 0.95rem;
+}
+
+.product-info {
+    position: relative;
+}
+
+.rating {
+    color: #f39c12;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.pros-cons {
+    display: flex;
+    gap: 20px;
+}
+
+.pros-cons ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.pros-cons h4 {
+    margin-bottom: 4px;
+    font-size: 0.95rem;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 8px;
+}
+
+.product-info table tr:nth-child(even) td {
+    background: #222;
+}
+
+.product-info table th {
+    background: #333;
+}
+
+th {
+    background: #333;
+    text-align: left;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: linear-gradient(135deg, #222, #444);
+    color: white;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .main-nav ul {
+        flex-direction: column;
+    }
+    .main-nav li {
+        margin: 5px 0;
+    }
+}
+
+/* product hero section */
+.product-hero .hero-image {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.product-hero .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(0.95);
+    transition: transform 0.3s ease;
+}
+
+.product-hero .hero-image:hover img {
+    transform: scale(1.05);
+}
+
+.hero-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero-overlay h2 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.hero-overlay p {
+    margin: 10px 0 0;
+    font-size: 1.2rem;
+}
+
+/* product details section */
+.product-details {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #111;
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    animation: fadeIn 0.5s ease;
+}
+
+.product-details .rating {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.product-details .section-title {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.product-details table {
+    margin-bottom: 20px;
+}
+
+/* pros and cons styling */
+.pros-cons {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.pros, .cons {
+    flex: 1;
+}
+
+.pros h4 {
+    color: #28a745;
+}
+
+.cons h4 {
+    color: #dc3545;
+}
+
+.pros-cons ul {
+    list-style: none;
+    padding: 0;
+}
+
+.pros-cons li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.pros-cons li:last-child {
+    border-bottom: none;
+}
+
+/* responsive for pros-cons */
+@media (max-width: 600px) {
+    .pros-cons {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+/* shop grid cards */
+.shop-grid .product-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+    background: #fafafa;
+    padding: 40px 0;
+    border-radius: 8px;
+}
+
+.product-card {
+    text-align: center;
+    background: #fffffff3;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15), 0 0 20px rgba(255, 217, 0, 0.3);
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product-card span {
+    display: block;
+    padding: 8px 4px;
+    font-size: 0.9rem;
+    color: #333;
+    font-weight: bold;
+}
+
+.card-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #ffd90000;
+    color: #000;
+    padding: 2px 6px;
+    font-size: 0.75rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.card-desc {
+    font-size: 0.8rem;
+    color: #000000;
+    padding: 0 6px 8px;
+}
+
+.product-card {
+    position: relative;
+}
+
+.product-card a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.product-card a:hover {
+    background: #f0f0f0;
+}

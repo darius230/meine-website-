@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+        <meta charset="UTF-8">
+        <style>
+            body {
+                background: url('https://cdn.prod.www.spiegel.de/images/910c0a6b-0001-0004-0000-000001423801_w1840_r1.5_fpx56.32_fpy44.99.webp') center/cover no-repeat fixed;
+            }
+        </style>
+        <style>
+            .product-cards {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                gap: 10rem 5rem;
+                margin: 3rem 0;
+            }
+            .product-card {
+                background: transparent;
+                border-radius: 2rem;
+                box-shadow: 0 8px 32px #0007;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                padding: 2rem 1.5rem;
+                transition: transform 0.2s, box-shadow 0.2s;
+                position: relative;
+            }
+            .product-card:hover {
+                transform: translateY(-8px) scale(1.03);
+                box-shadow: 0 16px 48px #000a;
+            }
+            .product-card img {
+                max-width: 120px;
+                max-height: 120px;
+                margin-bottom: 1.2rem;
+                border-radius: 1rem;
+                background: #fff2;
+                box-shadow: 0 2px 12px #0004;
+            }
+            .product-card span {
+                font-size: 1.3rem;
+                font-weight: bold;
+                margin-bottom: 0.5rem;
+                color: #fff;
+            }
+            .price {
+                color: #e0e0e0;
+                font-size: 1.1rem;
+                font-weight: normal;
+            }
+            @media (max-width: 900px) {
+                .product-cards {
+                    grid-template-columns: 1fr;
+                    grid-template-rows: auto;
+                }
+            }
+        </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alle Smartphones</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">Meine Website</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html#shop">Shop</a></li>
+                <li><a href="index.html#about">Über mich</a></li>
+                <li><a href="index.html#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="shop-grid">
+            <h2 class="section-title">Alle Smartphones</h2>
+            <div class="product-cards">
+                <div class="product-card">
+                    <a href="product5.html">
+                        <img src="https://www.alternate.de/p/600x600/4/9/Das_Fairphone__Gen__6__256GB__Handy@@100121394.jpg" alt="Fairphone 6">
+                        <span>Fairphone (Gen. 6)</span>
+                        <span class="price">~499 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product5.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product6.html">
+                        <img src="https://i.otto.de/i/otto/49a68512-e4e9-5754-bd2c-327611c06bb6/apple-iphone-17-pro-max-smartphone-17-4-cm-6-9-zoll-2000-gb-speicherplatz-48-mp-kamera-cosmic-orange.jpg" alt="iPhone 17 Pro Max">
+                        <span>iPhone 17 Pro Max</span>
+                        <span class="price">~1499 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product6.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product7.html">
+                        <img src="https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_172080637?x=536&y=402&format=jpg&quality=80&sp=yes&strip=yes&trim&ex=536&ey=402&align=center&resizesource&unsharp=1.5x1+0.7+0.02&cox=0&coy=0&cdx=536&cdy=402" alt="Xiaomi 17 Smartphone">
+                        <span>Xiaomi 17 512 GB</span>
+                        <span class="price">~699 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product7.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product8.html">
+                        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQTzfJj0VhTkkClHiWFsOx6C-EhI2WWIerL_dyg4qcosOLA0PoeQgXIUBdklNMSJFivq_dXhCOeNEC9HtA8VU_ZroG_T--jOcoE2wpAV5OWpQu3UamOl-WQCg" alt="Samsung Galaxy A16">
+                        <span>Samsung Galaxy A16</span>
+                        <span class="price">105 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product8.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product11.html">
+                        <img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-black?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1723345686003" alt="Apple iPhone 17">
+                        <span>iPhone 17 256 GB</span>
+                        <span class="price">~999 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product11.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+                <div class="product-card">
+                    <a href="product12.html">
+                        <img src="https://i0.wp.com/www.sparsmart24.com/wp-content/uploads/2024/03/SS24IP15PTBU_01.jpg?fit=1000%2C1000&ssl=1" alt="Apple iPhone 15 Pro">
+                        <span>iPhone 15 Pro 128 GB</span>
+                        <span class="price">~999 €</span>
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=file:///C:/Users/Administrator/OneDrive/meine%20website/templates/product12.html" alt="QR Code" style="margin-top: 1rem;">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Meine Website</p>
+    </footer>
+</body>
+</html>
